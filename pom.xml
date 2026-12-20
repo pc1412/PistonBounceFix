@@ -4,12 +4,12 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>kr.oscc</groupId>
     <artifactId>piston-bounce-fix-paper</artifactId>
-    <version>0.1.0-experimental</version>
+    <version>0.1.1-26.4.1-alpha1</version>
     <name>PistonBounceFixPaper</name>
     <properties>
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <paper.version>26.3.build.277-stable</paper.version>
+        <paper.version>26.4.1.build.79-alpha</paper.version>
     </properties>
     <repositories>
         <repository>
@@ -32,7 +32,7 @@
         </dependency>
     </dependencies>
     <build>
-        <finalName>PistonBounceFixPaper-0.1.0-Paper26.3-experimental</finalName>
+        <finalName>PistonBounceFixPaper-0.1.1-Paper26.4.1-alpha1</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

@@ -44,7 +44,7 @@ public final class PistonBounceFixPaper extends JavaPlugin implements Listener {
         if (enabled) {
             getServer().getPluginManager().registerEvents(this, this);
         }
-        getLogger().info("Experimental API-only upward slime piston workaround: "
+        getLogger().info("Paper API-only upward slime piston workaround (" + getPluginMeta().getVersion() + "): "
             + (enabled ? "enabled" : "disabled") + ", delay=" + delayTicks
             + ", velocity=" + launchVelocity + ", tolerance=" + tolerance);
     }

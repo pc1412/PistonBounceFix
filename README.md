@@ -1,6 +1,6 @@
-# PistonBounceFixPaper 0.1.0-experimental
+# PistonBounceFixPaper 0.1.1 — Paper 26.4.1 alpha1
 
-Minecraft **26.3 / Paper API 26.3.build.277-stable / Java 25** 전용 시험용 플러그인입니다.
+Minecraft **26.4.1 / Paper API 26.4.1.build.79-alpha / Java 25** 대응 빌드입니다. 기존 Paper 26.3용 실험판은 별도 릴리스로 유지합니다.
 
 ## 목적
 
@@ -8,7 +8,7 @@ xjuunn의 [piston-bounce-fix](https://github.com/xjuunn/piston-bounce-fix)는 �
 
 ## 설치
 
-1. 대상 Paper 26.3 서버를 중지합니다.
+1. 대상 Paper 26.4.1 서버를 중지합니다.
 2. JAR를 서버의 `plugins/` 폴더에 복사합니다.
 3. 서버를 시작합니다. Fabric이나 클라이언트 모드는 필요 없습니다.
 4. 설정은 `plugins/PistonBounceFixPaper/config.yml`에서 변경하고 서버를 재시작합니다.
@@ -50,8 +50,8 @@ xjuunn의 [piston-bounce-fix](https://github.com/xjuunn/piston-bounce-fix)는 �
 - 원본은 피스톤의 내부 속도 처리와 충돌 검증 로직 자체를 변경하는 반면, 이 플러그인은 관찰 후 플레이어 속도를 한 번 보정합니다.
 - 위 방향 확장만 대상으로 하며 수평 및 하향 피스톤, 수축, 다른 임펄스는 수정하지 않습니다.
 - 서버 위치와 클라이언트 위치의 불일치, 네트워크 지연 및 이동 검증 때문에 보정이 실패하거나 정상 도약에 추가 보정이 나타날 수 있습니다. 지연 및 접촉 허용 범위 조정이 필요할 수 있습니다.
-- Paper 26.3 멀티플레이 실환경에서의 문제 해결 여부는 아직 검증되지 않았습니다. 운영 서버의 정식 배포 전 별도 테스트를 권장합니다.
-- Folia, Spigot, 다른 Minecraft 버전은 검증/지원 대상이 아닙니다.
+- Paper 26.3 실서버에서 운영자가 연속 도약 및 이동 검증 경고 없음, 최종 테스트 성공을 보고했습니다. Paper 26.4.1 빌드의 별도 실서버 검증은 아직 필요합니다.
+- Folia, Spigot 및 명시하지 않은 Minecraft 버전은 검증/지원 대상이 아닙니다.
 
 ## 빌드
 
@@ -61,14 +61,15 @@ Java 25, Maven 3.9 이상:
 mvn clean verify
 ```
 
-결과 JAR: `target/PistonBounceFixPaper-0.1.0-Paper26.3-experimental.jar`
+결과 JAR: `target/PistonBounceFixPaper-0.1.1-Paper26.4.1-alpha1.jar`
 
 원본 프로젝트는 CC0 1.0 Universal입니다. `NOTICE.md`, `THIRD_PARTY_LICENSE.txt`를 참조하세요. 새 Paper 플러그인은 MIT License(`LICENSE`)로 배포합니다.
 
 ## 사전 빌드 다운로드
 
-- [시험용 JAR](dist/PistonBounceFixPaper-0.1.0-Paper26.3-experimental.jar)
+- [Paper 26.4.1 JAR](dist/PistonBounceFixPaper-0.1.1-Paper26.4.1-alpha1.jar)
+- [Paper 26.3 JAR (실서버 테스트 성공)](dist/PistonBounceFixPaper-0.1.0-Paper26.3-experimental.jar)
 - [SHA-256 체크섬](dist/SHA256SUMS)
 - [GitHub Releases](https://github.com/pc1412/PistonBounceFix/releases)
 
-빌드 검증: Java 25 / Paper API 26.3.build.277-stable, Maven `clean verify`, 기하 및 속도 단위 테스트 7개 통과.
+빌드 검증: Java 25 / Paper API 26.4.1.build.79-alpha, Maven `clean verify`, 기하 및 속도 단위 테스트 7개 통과.

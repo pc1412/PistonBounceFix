@@ -1,5 +1,5 @@
 name: PistonBounceFixPaper
-version: '0.1.0-experimental'
+version: '0.1.1-26.4.1-alpha1'
 main: kr.oscc.pistonbouncefix.PistonBounceFixPaper
-api-version: '26.3'
-description: Experimental, narrowly scoped upward slime piston bounce workaround for Paper 26.3.
+api-version: '26.4.1'
+description: Experimental, narrowly scoped upward slime piston bounce workaround for Paper 26.4.1.
