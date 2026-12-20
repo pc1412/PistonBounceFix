@@ -1,0 +1,16 @@
+# Experimental workaround: upward piston extension moving a slime block only.
+enabled: true
+
+# Wait for the piston to finish extending (1-5 server ticks).
+delay-ticks: 3
+
+# Absolute minimum upward velocity (blocks/tick); 1.0 is the vanilla slime piston impulse.
+# Valid range: 0.1-1.0. Never adds this value to the existing velocity.
+launch-velocity: 1.0
+
+# How close the player's feet must be to the original and final top surfaces.
+# Valid range: 0.05-0.25 blocks. 
+contact-tolerance: 0.20
+
+# Log accepted candidates, skipped candidates, and velocity corrections.
+debug: false
